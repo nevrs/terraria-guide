@@ -1,6 +1,6 @@
 # terraria-guide
 
-テラリア（Terraria）を初めて遊ぶ人のための、日本語の入門ガイド。5回に分けて、1ステップずつ進めます。
+テラリア（Terraria）の、日本語の入門ガイド。5回に分けて、1ステップずつ進めます。
 
 **読む**: https://nevrs.github.io/terraria-guide/
 
