@@ -1,6 +1,6 @@
 # terraria-guide — Agent Instructions
 
-テラリア（Terraria, PC 版 1.4 系）の初心者向け入門ガイド。静的な HTML だけで、ビルドは無い。
+テラリア（Terraria, PC 版 1.4 系）の入門ガイド。静的な HTML だけで、ビルドは無い。
 5回に分けて、1ステップずつ進める作り。読み手は個人（身近な人）で、URL を渡して読んでもらう。
 GitHub Pages で配信するため、URL を知っていれば誰でも読める（検索には出さない設定）。
 
