@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第1回 ゲームの基本 — テラリア はじめの一歩</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-session="s1">
+
+<header class="hero">
+  <p class="crumb"><a href="index.html">← 目次にもどる</a></p>
+  <h1>第1回　ゲームの基本</h1>
+  <p>この回のゴール: 歩く・ジャンプする・掘る・作る、の4つができるようになる。</p>
+</header>
+
+<nav class="steps" aria-label="この回のステップ">
+  <div class="inner">
+    <ol id="navlist"></ol>
+    <div class="bar" aria-hidden="true"><span id="barfill"></span></div>
+  </div>
+</nav>
+
+<main>
+
+<section class="step" id="s1-1" data-title="1-1 はじめる">
+  <h2><span class="num">1-1</span>キャラクターとワールドを作る</h2>
+  <p class="goal">ゴール: 遊び始められる状態にする。</p>
+
+  <h3>キャラクターの難易度は Classic（クラシック）</h3>
+  <p>キャラクターを作るとき、難易度を選びます。最初は <strong>Classic</strong> をおすすめします。死んでも、失うのは所持金の一部だけで、持ち物は残ります。</p>
+  <table>
+    <tr><th>難易度</th><th>死んだとき</th><th>最初に選ぶ？</th></tr>
+    <tr><td>Journey<span class="en"> ジャーニー</span></td><td>ズルができる練習モード。ペナルティなし。</td><td>練習したいなら</td></tr>
+    <tr><td>Classic<span class="en"> クラシック</span></td><td>所持金の一部を落とす。</td><td><strong>おすすめ</strong></td></tr>
+    <tr><td>Mediumcore<span class="en"> ミディアムコア</span></td><td>持ち物を全部落とす。</td><td>慣れてから</td></tr>
+    <tr><td>Hardcore<span class="en"> ハードコア</span></td><td>キャラクターのデータが消える。</td><td>選ばない</td></tr>
+  </table>
+
+  <h3>ワールドを作る</h3>
+  <p>キャラクターを作ったら、遊ぶ世界（ワールド）を新しく作ります。名前を付けるだけで始められます。画面に出る標準の設定のままで大丈夫です。</p>
+
+  <figure class="shot">
+    <img src="images/s1-create-character.png" alt="キャラクター作成の画面" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+    <div class="ph">ここにスクリーンショット: キャラクター作成の画面（難易度を選ぶところ）</div>
+    <figcaption>キャラクター作成の画面。中央の枠の左側に並ぶ4つが難易度（Journey / Classic / Mediumcore / Hardcore）</figcaption>
+  </figure>
+
+  <div class="tip"><b>ポイント</b>キャラクターとワールドは、別々に保存されます。同じキャラクターで、別のワールドを遊ぶこともできます。</div>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s1-1a">Classic のキャラクターを作った</label>
+    <label><input type="checkbox" data-k="s1-1b">ワールドを作って、ゲームを始めた</label>
+  </div>
+</section>
+
+<section class="step" id="s1-2" data-title="1-2 操作">
+  <h2><span class="num">1-2</span>操作を覚える</h2>
+  <p class="goal">ゴール: 歩く、ジャンプする、道具を使う、持ち物を開く。</p>
+
+  <table>
+    <tr><th>やりたいこと</th><th>操作（初期設定）</th></tr>
+    <tr><td>左右に歩く</td><td><kbd>A</kbd> / <kbd>D</kbd></td></tr>
+    <tr><td>ジャンプ</td><td><kbd>Space</kbd>（スペースキー）</td></tr>
+    <tr><td>道具を使う・攻撃する・ブロックを置く</td><td>マウスの左クリック</td></tr>
+    <tr><td>扉や宝箱を開ける、NPC に話しかける</td><td>マウスの右クリック</td></tr>
+    <tr><td>手に持つ道具を切り替える</td><td><kbd>1</kbd>〜<kbd>0</kbd>、またはマウスのホイール</td></tr>
+    <tr><td>持ち物（インベントリ）を開く・閉じる</td><td><kbd>Esc</kbd></td></tr>
+    <tr><td>足場（プラットフォーム）をすり抜けて降りる</td><td><kbd>S</kbd></td></tr>
+    <tr><td>地図を開く</td><td><kbd>M</kbd></td></tr>
+  </table>
+
+  <p>まず、歩いて、ジャンプしてみてください。</p>
+
+  <div class="tip"><b>ポイント</b>キーの設定は、ゲームの「設定」→「操作」で見られます。この表と違っていたら、そこを確認してください。</div>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s1-2a">歩いて、ジャンプした</label>
+    <label><input type="checkbox" data-k="s1-2b"><kbd>Esc</kbd> で持ち物を開いて、閉じた</label>
+  </div>
+</section>
+
+<section class="step" id="s1-3" data-title="1-3 画面">
+  <h2><span class="num">1-3</span>画面の見かたを知る</h2>
+  <p class="goal">ゴール: 体力とホットバーの場所がわかる。</p>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 640 330" role="img" aria-label="ゲーム画面の配置のイメージ">
+      <rect x="2" y="2" width="636" height="326" rx="8" fill="var(--sky)" stroke="var(--line)" stroke-width="2"/>
+      <rect x="2" y="250" width="636" height="78" fill="var(--grass)"/>
+      <rect x="2" y="270" width="636" height="58" fill="var(--dirt)"/>
+      <!-- ホットバー -->
+      <g>
+        <rect x="14" y="14" width="30" height="30" rx="3" fill="var(--card)" stroke="var(--ink)"/>
+        <rect x="48" y="14" width="30" height="30" rx="3" fill="var(--card)" stroke="var(--ink)"/>
+        <rect x="82" y="14" width="30" height="30" rx="3" fill="var(--card)" stroke="var(--ink)"/>
+        <rect x="116" y="14" width="30" height="30" rx="3" fill="var(--card)" stroke="var(--ink)"/>
+        <rect x="150" y="14" width="30" height="30" rx="3" fill="var(--card)" stroke="var(--ink)"/>
+        <rect x="184" y="14" width="30" height="30" rx="3" fill="var(--card)" stroke="var(--ink)"/>
+        <rect x="218" y="14" width="30" height="30" rx="3" fill="var(--card)" stroke="var(--ink)"/>
+        <rect x="252" y="14" width="30" height="30" rx="3" fill="var(--card)" stroke="var(--ink)"/>
+        <rect x="286" y="14" width="30" height="30" rx="3" fill="var(--card)" stroke="var(--ink)"/>
+        <rect x="320" y="14" width="30" height="30" rx="3" fill="var(--card)" stroke="var(--ink)"/>
+      </g>
+      <text x="14" y="66" font-size="14" font-weight="bold">① ホットバー（1〜0キーで持ち替え）</text>
+      <!-- 体力 -->
+      <g fill="#d33a3a">
+        <circle cx="440" cy="26" r="9"/><circle cx="462" cy="26" r="9"/><circle cx="484" cy="26" r="9"/>
+        <circle cx="506" cy="26" r="9"/><circle cx="528" cy="26" r="9"/>
+      </g>
+      <text x="400" y="56" font-size="14" font-weight="bold">② 体力（ハート）</text>
+      <!-- マナ -->
+      <g fill="#3a6ad3">
+        <circle cx="612" cy="110" r="8"/><circle cx="612" cy="132" r="8"/><circle cx="612" cy="154" r="8"/>
+      </g>
+      <text x="470" y="130" font-size="14" font-weight="bold">③ マナ（星）</text>
+      <text x="470" y="150" font-size="12" class="sub">魔法を使うときに減る</text>
+      <!-- ミニマップ -->
+      <rect x="560" y="12" width="68" height="68" rx="4" fill="var(--card)" stroke="var(--ink)" stroke-dasharray="4 3"/>
+      <text x="566" y="50" font-size="11" class="sub">ミニマップ</text>
+      <!-- プレイヤー -->
+      <g>
+        <circle cx="300" cy="206" r="9" fill="#e8b98a" stroke="var(--ink)"/>
+        <rect x="291" y="215" width="18" height="26" fill="#3b6fb6" stroke="var(--ink)"/>
+        <rect x="291" y="241" width="8" height="10" fill="#3a3a3a"/>
+        <rect x="301" y="241" width="8" height="10" fill="#3a3a3a"/>
+      </g>
+      <text x="326" y="226" font-size="14" font-weight="bold">④ 自分のキャラクター</text>
+      <text x="14" y="318" font-size="12" class="on-dark">配置のイメージです。表示はバージョンや設定で少し変わります。</text>
+    </svg>
+    <figcaption>画面の配置のイメージ（実際の絵とは違います）</figcaption>
+  </figure>
+
+  <ul>
+    <li><strong>体力</strong>: ハートの数で表します。ゼロになると死にます。最初は5個分（体力100）です。</li>
+    <li><strong>ホットバー</strong>: すぐ使う道具を置いておく10マスです。最初は、銅のつるはし・斧・短剣が入っています。</li>
+    <li><strong>ミニマップ</strong>: 近くの地形が見えます。<kbd>M</kbd> で大きな地図が開きます。</li>
+  </ul>
+
+  <figure class="shot">
+    <img src="images/s1-hud.png" alt="実際のゲーム画面" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+    <div class="ph">ここにスクリーンショット: ゲーム開始直後の実際の画面</div>
+    <figcaption>実際のゲーム画面。左上がホットバー、右上が体力（ハート）・マナ（星）・ミニマップ</figcaption>
+  </figure>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s1-3a">体力（ハート）とホットバーがどこにあるか、画面で見つけた</label>
+  </div>
+</section>
+
+<section class="step" id="s1-4" data-title="1-4 アイテム">
+  <h2><span class="num">1-4</span>アイテムと持ち物</h2>
+  <p class="goal">ゴール: 道具を持ち替えて、ブロックを拾って置ける。</p>
+
+  <h3>手に持つ道具を切り替える</h3>
+  <p>数字キー（<kbd>1</kbd>〜<kbd>0</kbd>）を押すと、ホットバーの道具に持ち替わります。道具によって、左クリックで起きることが変わります。</p>
+  <ul>
+    <li><strong>つるはし</strong>: ブロックを掘る。</li>
+    <li><strong>斧</strong>: 木を切る。</li>
+    <li><strong>剣</strong>: 敵を攻撃する。</li>
+    <li><strong>ブロック（土・木材・石など）</strong>: 左クリックで、その場所に置く。</li>
+  </ul>
+
+  <h3>持ち物を開く</h3>
+  <p><kbd>Esc</kbd> を押すと、持ち物（インベントリ）が開きます。ホットバーより大きな収納で、手に入れた物がここにたまります。道具を、ホットバーとの間でマウスで動かせます。</p>
+
+  <h3>アイテムの束を分ける</h3>
+  <p>同じアイテムは、束（スタック）になっています。束を右クリックすると、1個だけ取り出せます。押しっぱなしにすると、続けて取れます。</p>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s1-4a">数字キーで、道具を持ち替えた</label>
+    <label><input type="checkbox" data-k="s1-4b">ブロックを置いた</label>
+  </div>
+</section>
+
+<section class="step" id="s1-5" data-title="1-5 採掘">
+  <h2><span class="num">1-5</span>掘る・切る</h2>
+  <p class="goal">ゴール: 土を掘り、木を切って、木材を手に入れる。</p>
+
+  <h3>土を掘る</h3>
+  <p>つるはしを持って、掘りたいブロックに向けて左クリックを押し続けます。掘ると、土のブロックが持ち物に入ります。</p>
+  <div class="warn"><b>注意</b>足の真下を掘り続けると、深い穴に落ちて、戻れなくなります。掘るときは、<strong>斜めに階段のように</strong>掘ってください。</div>
+
+  <h3>木を切る</h3>
+  <p>斧を持って、木の<strong>いちばん下</strong>のブロックを狙います。1本まるごと切り倒せて、木材（Wood）が手に入ります。</p>
+  <p>木材は、ほぼ全部の道具・家具の材料です。最初の昼は、木材を集めるのが仕事です。目安は100個です。</p>
+
+  <div class="tip"><b>ポイント</b><kbd>Ctrl</kbd> を押すと「スマートカーソル」が入り切りできます。掘る・置くときの狙いを、ゲームが補ってくれます。操作に慣れないうちは楽になります。</div>
+
+  <figure class="shot">
+    <img src="images/s1-chop-tree.png" alt="木を切っているところ" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+    <div class="ph">ここにスクリーンショット: 斧で木を切っている場面</div>
+    <figcaption>木のいちばん下を狙って切る</figcaption>
+  </figure>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s1-5a">土を掘って、階段状の穴をつくった</label>
+    <label><input type="checkbox" data-k="s1-5b">木材を100個ほど集めた</label>
+  </div>
+</section>
+
+<section class="step" id="s1-6" data-title="1-6 クラフト">
+  <h2><span class="num">1-6</span>作る（クラフト）</h2>
+  <p class="goal">ゴール: 作業台（Work Bench）を作って置く。</p>
+
+  <h3>持ち物から作る</h3>
+  <p>持ち物を開くと、画面の左側に「Crafting（作る）」の欄が出て、いま作れる物のリストが並びます。材料が足りている物だけが出ます。作りたい物を選んでクリックすると、材料を使って、その物ができます。</p>
+  <p>木材が10個あれば、<strong>作業台（Work Bench）</strong>が作れます。作ったら、ホットバーに入れて、地面に置いてください。</p>
+
+  <h3>作業台のそばで作る</h3>
+  <p>作業台のそばに立つと、作れる物が増えます。木の剣・ドア・いすなどは、作業台が必要です。</p>
+  <p>このように、「作る場所（作業台、かまど、金床など）」が、作れる物を決めています。これを「クラフトステーション」と呼びます。</p>
+
+  <figure class="shot">
+    <img src="images/s1-crafting.png" alt="クラフトの画面" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+    <div class="ph">ここにスクリーンショット: 持ち物を開いて、作業台を作るところ</div>
+    <figcaption>持ち物を開いた画面。左側の「Crafting」の欄から選んで作る</figcaption>
+  </figure>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s1-6a">作業台を作って、地面に置いた</label>
+    <label><input type="checkbox" data-k="s1-6b">作業台のそばで、木の剣を作った</label>
+  </div>
+</section>
+
+<div class="reset"><button type="button" id="reset">この回のチェックを全部はずす</button></div>
+
+<div class="pager">
+  <a href="index.html">← 目次</a>
+  <a href="session-2.html">第2回 生活基盤を整える →</a>
+</div>
+
+</main>
+
+<footer>
+  <p>非公式のファンページです。参考: <a href="https://terraria.wiki.gg/wiki/Game_controls">Game controls</a> / <a href="https://terraria.wiki.gg/wiki/Guide:Getting_started">Getting started</a></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

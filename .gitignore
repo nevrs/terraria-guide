@@ -1,0 +1,9 @@
+# OS / エディタ
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
+.idea/
+
+# 作業中の一時ファイル（スクリーンショットなど）
+_*

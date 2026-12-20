@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第2回 生活基盤を整える — テラリア はじめの一歩</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-session="s2">
+
+<header class="hero">
+  <p class="crumb"><a href="index.html">← 目次にもどる</a></p>
+  <h1>第2回　生活基盤を整える</h1>
+  <p>この回のゴール: 家を建てて、NPC を迎え、金属の装備を作れるようになる。</p>
+</header>
+
+<nav class="steps" aria-label="この回のステップ">
+  <div class="inner">
+    <ol id="navlist"></ol>
+    <div class="bar" aria-hidden="true"><span id="barfill"></span></div>
+  </div>
+</nav>
+
+<main>
+
+<section class="step" id="s2-1" data-title="2-1 夜の備え">
+  <h2><span class="num">2-1</span>夜が来る前の準備</h2>
+  <p class="goal">ゴール: 武器と松明（たいまつ）を用意する。</p>
+
+  <p>空が暗くなってきたら、夜です。夜は、ゾンビや、空を飛ぶ目玉の敵（デーモンアイ）が出ます。夜が来る前に、武器と家を用意しましょう。</p>
+
+  <h3>木の武器を作る（作業台のそばで）</h3>
+  <table>
+    <tr><th>道具</th><th>材料</th></tr>
+    <tr><td>木の剣<span class="en"> Wooden Sword</span></td><td>木材 7</td></tr>
+    <tr><td>木の弓<span class="en"> Wooden Bow</span></td><td>木材 10</td></tr>
+    <tr><td>木の矢<span class="en"> Wooden Arrow</span></td><td>木材と石ブロック（1回で25本できる）</td></tr>
+  </table>
+  <p>最初から持っている銅の短剣でも戦えます。弓は離れた敵を撃てます。</p>
+
+  <h3>松明を作る</h3>
+  <p>松明（Torch）は、木材とジェル（Gel）から作ります。ジェルは、昼に草地にいる<strong>スライム</strong>を倒すと手に入ります。松明は、暗い場所を照らします。家にも、地下探検にも使います。</p>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s2-1a">木の剣か木の弓を作った</label>
+    <label><input type="checkbox" data-k="s2-1b">ジェルを集めて、松明を数本作った</label>
+  </div>
+</section>
+
+<section class="step" id="s2-2" data-title="2-2 家の条件">
+  <h2><span class="num">2-2</span>家になる条件を知る</h2>
+  <p class="goal">ゴール: 「家」と認められるのに必要なものがわかる。</p>
+
+  <p>ゲームが「家（NPC が住める部屋）」と認める部屋には、条件があります。</p>
+  <ul>
+    <li><strong>広さ</strong>: 外側の枠も含めて、60マス以上、750マス未満。外寸 横9×縦7 が作りやすいです。</li>
+    <li><strong>すき間なし</strong>: 壁・床・天井で囲まれていて、穴がないこと。出入りは、ドアで行います。</li>
+    <li><strong>背景の壁</strong>: 内側に、木の壁などを貼ること。地面にもともとある土の壁は、数えられません。</li>
+    <li><strong>家具が4種類</strong>: 光源（松明）、平らな台（作業台）、いす、ドアが、それぞれ1つ以上。</li>
+    <li><strong>立つ場所</strong>: 床は固体のブロック。NPC が立つ空間（2×3マスほど）を空けておく。</li>
+    <li><strong>場所</strong>: ワールドの端から10マス以上離れた、平らな所。</li>
+  </ul>
+
+  <div class="tip"><b>ポイント</b>家は、夜の避難所にもなります。ドアを閉めておけば、ゾンビは入れません。</div>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s2-2a">家の条件を、ひと通り読んだ</label>
+  </div>
+</section>
+
+<section class="step" id="s2-3" data-title="2-3 家をつくる">
+  <h2><span class="num">2-3</span>家を建てる</h2>
+  <p class="goal">ゴール: 外寸 9×7 の家を建てる。</p>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 560 330" role="img" aria-label="家の断面図">
+      <rect x="0" y="0" width="560" height="330" fill="var(--sky)" rx="8"/>
+      <rect x="0" y="282" width="560" height="48" fill="var(--grass)"/>
+      <!-- 枠（外寸 9x7、1マス=32） -->
+      <rect x="100" y="58" width="288" height="224" fill="var(--dirt)"/>
+      <!-- 内側（7x5） -->
+      <rect x="132" y="90" width="224" height="160" fill="var(--dirt-wall)"/>
+      <!-- ドア（左の壁、高さ3マス） -->
+      <rect x="100" y="154" width="32" height="96" fill="var(--door)"/>
+      <!-- 作業台（2x1） -->
+      <rect x="196" y="218" width="64" height="32" fill="var(--furn)" stroke="var(--ink)"/>
+      <!-- いす（1x2） -->
+      <rect x="296" y="186" width="32" height="64" fill="var(--furn)" stroke="var(--ink)"/>
+      <!-- 松明 -->
+      <circle cx="164" cy="122" r="7" fill="#f2c230" stroke="var(--ink)"/>
+      <!-- 寸法 -->
+      <line x1="100" y1="42" x2="388" y2="42" class="ln"/>
+      <line x1="100" y1="36" x2="100" y2="48" class="ln"/>
+      <line x1="388" y1="36" x2="388" y2="48" class="ln"/>
+      <text x="244" y="32" font-size="14" text-anchor="middle" font-weight="bold">横9マス（外寸）</text>
+      <line x1="408" y1="58" x2="408" y2="282" class="ln"/>
+      <line x1="402" y1="58" x2="414" y2="58" class="ln"/>
+      <line x1="402" y1="282" x2="414" y2="282" class="ln"/>
+      <text x="420" y="176" font-size="14" font-weight="bold">縦7マス</text>
+      <text x="420" y="196" font-size="14" font-weight="bold">（外寸）</text>
+      <!-- 名前 -->
+      <text x="60" y="205" font-size="13" font-weight="bold" text-anchor="middle">ドア</text>
+      <line x1="76" y1="200" x2="98" y2="200" class="ln"/>
+      <text x="228" y="212" font-size="13" text-anchor="middle" font-weight="bold" class="on-tan">作業台</text>
+      <text x="312" y="178" font-size="13" text-anchor="middle" font-weight="bold" class="on-tan">いす</text>
+      <text x="164" y="108" font-size="13" text-anchor="middle" font-weight="bold" class="on-tan">松明</text>
+      <text x="244" y="132" font-size="13" text-anchor="middle" class="on-tan">内側に背景の壁</text>
+      <text x="244" y="304" font-size="13" text-anchor="middle" class="on-dark">地面</text>
+    </svg>
+    <figcaption>家の断面図。茶色の部分がブロックの枠、うすい茶色が背景の壁（内寸は 横7×縦5）</figcaption>
+  </figure>
+
+  <h3>手順</h3>
+  <ol>
+    <li>平らな地面に、木ブロックで床（横9マス）を置く。</li>
+    <li>左右に、高さ7マスの壁を立てる。天井をふさぐ。</li>
+    <li>内側に木の壁（Wood Wall）を貼る。木材1個から4枚できる。</li>
+    <li>片側の壁にドアを付ける。木材6個で作れる。</li>
+    <li>中に作業台、いす（木材4個）、松明を置く。</li>
+  </ol>
+
+  <figure class="shot">
+    <img src="images/s2-house.png" alt="完成した家" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+    <div class="ph">ここにスクリーンショット: 完成した家の外観</div>
+    <figcaption>こった作りの大きな家の例。最初から、ここまで作らなくて大丈夫です</figcaption>
+  </figure>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s2-3a">外枠を作った</label>
+    <label><input type="checkbox" data-k="s2-3b">壁を貼って、ドアと家具を置いた</label>
+  </div>
+</section>
+
+<section class="step" id="s2-4" data-title="2-4 家の確認">
+  <h2><span class="num">2-4</span>家として認められたか確かめる</h2>
+  <p class="goal">ゴール: ゲームに「ここは家だ」と認めてもらう。</p>
+
+  <p>持ち物を開いた画面の右側（ミニマップの下あたり）にある、<strong>家のマーク（住居メニュー）</strong>を押します。メニューの中の「?」のボタンを押して、家の中をクリックしてください。</p>
+  <ul>
+    <li>条件を満たしていれば、家として認められます。</li>
+    <li>満たしていなければ、足りない物を教えてくれます。表示に従って直します。</li>
+  </ul>
+
+  <figure class="shot">
+    <img src="images/s2-housing-menu.png" alt="住居メニュー" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+    <div class="ph">ここにスクリーンショット: 住居メニューと「?」ボタン</div>
+    <figcaption>矢印の先が、住居メニューの家のマーク</figcaption>
+  </figure>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s2-4a">住居メニューで、家として認められた</label>
+  </div>
+</section>
+
+<section class="step" id="s2-5" data-title="2-5 NPC">
+  <h2><span class="num">2-5</span>NPC を迎える</h2>
+  <p class="goal">ゴール: 家に NPC を住まわせる。</p>
+
+  <p>NPC は、条件がそろうと、空いている家に自分から引っ越してきます。<strong>NPC ひとりにつき、家（部屋）が1つ</strong>必要です。</p>
+  <table>
+    <tr><th>NPC</th><th>来る条件・できること</th></tr>
+    <tr><td>ガイド<span class="en"> Guide</span></td><td>最初からいる。家を建てると住む。道具のレシピを教えてくれる。</td></tr>
+    <tr><td>商人<span class="en"> Merchant</span></td><td>銀貨を50枚持っていると来る。家が必要。道具や松明などを売る。</td></tr>
+    <tr><td>看護師<span class="en"> Nurse</span></td><td>ライフクリスタルを最初に使うと来る。お金を払うと体力を回復してくれる。</td></tr>
+  </table>
+
+  <p>NPC に話しかけるには、右クリックを使います。</p>
+
+  <div class="tip"><b>ポイント</b>家をあと2〜3軒、同じ要領で建てておくと、NPC が来たときにすぐ住まわせられます。</div>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s2-5a">ガイドを家に住まわせた</label>
+    <label><input type="checkbox" data-k="s2-5b">NPC に右クリックで話しかけた</label>
+  </div>
+</section>
+
+<section class="step" id="s2-6" data-title="2-6 かまど">
+  <h2><span class="num">2-6</span>かまどで鉱石を溶かす</h2>
+  <p class="goal">ゴール: かまど（Furnace）を作って置く。</p>
+
+  <h3>かまどを作る</h3>
+  <p>作業台のそばで、<strong>石20個＋木材4個＋松明3本</strong>から作れます。作ったら、家の近くに置きます。</p>
+
+  <h3>鉱石をインゴットにする</h3>
+  <p>掘った鉱石（銅・鉄など）は、そのままでは装備に使えません。かまどの近くで、金属の棒（インゴット / Bar）に溶かします。</p>
+
+  <div class="tip"><b>ポイント</b>石（Stone）は、地面の少し下を掘ると見つかります。かまど用に20個以上、集めておきましょう。</div>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s2-6a">石を20個以上集めた</label>
+    <label><input type="checkbox" data-k="s2-6b">かまどを作って置いた</label>
+  </div>
+</section>
+
+<section class="step" id="s2-7" data-title="2-7 装備">
+  <h2><span class="num">2-7</span>金床で装備を作る</h2>
+  <p class="goal">ゴール: 金床（Anvil）を使えるようにして、金属の装備を作る。</p>
+
+  <h3>金床（Anvil）を用意する</h3>
+  <p>鉄や鉛のインゴット5本から、作業台のそばで作れます。商人が売っていることもあります。</p>
+
+  <h3>金属の装備を作る</h3>
+  <p>金床のそばに立つと、金属の武器や防具が作れます。防具を着ると、敵から受けるダメージが減ります。</p>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s2-7a">金床を用意した</label>
+    <label><input type="checkbox" data-k="s2-7b">金属の装備を1つ作った</label>
+  </div>
+</section>
+
+<div class="reset"><button type="button" id="reset">この回のチェックを全部はずす</button></div>
+
+<div class="pager">
+  <a href="session-1.html">← 第1回 ゲームの基本</a>
+  <a href="session-3.html">第3回 探索と成長 →</a>
+</div>
+
+</main>
+
+<footer>
+  <p>非公式のファンページです。参考: <a href="https://terraria.wiki.gg/wiki/NPC_housing">NPC housing</a> / <a href="https://terraria.wiki.gg/wiki/Guide:Game_progression">Game progression</a></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

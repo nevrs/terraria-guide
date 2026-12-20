@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第5回 ゲーム全体の進め方 — テラリア はじめの一歩</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-session="s5">
+
+<header class="hero">
+  <p class="crumb"><a href="index.html">← 目次にもどる</a></p>
+  <h1>第5回　ゲーム全体の進め方</h1>
+  <p>この回のゴール: ゲームの大きな流れがわかり、ハードモードと長い目標に進める。</p>
+</header>
+
+<nav class="steps" aria-label="この回のステップ">
+  <div class="inner">
+    <ol id="navlist"></ol>
+    <div class="bar" aria-hidden="true"><span id="barfill"></span></div>
+  </div>
+</nav>
+
+<main>
+
+<section class="step" id="s5-1" data-title="5-1 大きな流れ">
+  <h2><span class="num">5-1</span>ゲームの大きな流れ</h2>
+  <p class="goal">ゴール: これからの道すじが見える。</p>
+
+  <figure class="diagram">
+    <svg viewBox="0 0 560 470" role="img" aria-label="ゲームの流れ">
+      <defs>
+        <marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0 0 L10 5 L0 10 z" fill="var(--ink)"/>
+        </marker>
+      </defs>
+      <g stroke="var(--ink)" stroke-width="1.3">
+        <rect x="100" y="10" width="360" height="52" rx="10" fill="var(--accent-soft)"/>
+        <rect x="100" y="90" width="360" height="52" rx="10" fill="var(--accent-soft)"/>
+        <rect x="100" y="170" width="360" height="52" rx="10" fill="var(--warn-soft)"/>
+        <rect x="100" y="250" width="360" height="52" rx="10" fill="var(--card)"/>
+        <rect x="100" y="330" width="360" height="52" rx="10" fill="var(--card)"/>
+        <rect x="100" y="410" width="360" height="52" rx="10" fill="var(--card)"/>
+      </g>
+      <g stroke="var(--ink)" stroke-width="1.3" marker-end="url(#arw)">
+        <line x1="280" y1="62" x2="280" y2="88"/>
+        <line x1="280" y1="142" x2="280" y2="168"/>
+        <line x1="280" y1="222" x2="280" y2="248"/>
+        <line x1="280" y1="302" x2="280" y2="328"/>
+        <line x1="280" y1="382" x2="280" y2="408"/>
+      </g>
+      <g text-anchor="middle" font-size="15" font-weight="bold">
+        <text x="280" y="32">① 序盤（第1〜3回）</text>
+        <text x="280" y="108">② ハードモード前のボス</text>
+        <text x="280" y="188">③ 肉の壁（ここで世界が変わる）</text>
+        <text x="280" y="268">④ 機械のボス3体</text>
+        <text x="280" y="348">⑤ プランテラ → ゴーレム</text>
+        <text x="280" y="428">⑥ 月の終盤イベント → ムーンロード</text>
+      </g>
+      <g text-anchor="middle" font-size="12" class="sub">
+        <text x="280" y="50">家・NPC・装備・鉱石・ライフクリスタル</text>
+        <text x="280" y="128">クトゥルフの目、スケルトロンなど</text>
+        <text x="280" y="208">倒すと、ハードモードが始まる</text>
+        <text x="280" y="288">ツインズ、デストロイヤー、スケルトロン・プライム</text>
+        <text x="280" y="368">ジャングルの奥へ</text>
+        <text x="280" y="448">いちばん最後の強敵</text>
+      </g>
+    </svg>
+    <figcaption>ゲームの流れ</figcaption>
+  </figure>
+
+  <p>これまでの4回は、①と②でした。第5回は、③からあとの話です。急いで進める必要はありません。②のうちに、装備や家をじっくり整えるのも、楽しみ方のひとつです。</p>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s5-1a">①〜⑥の流れを、ひと通り読んだ</label>
+  </div>
+</section>
+
+<section class="step" id="s5-2" data-title="5-2 肉の壁">
+  <h2><span class="num">5-2</span>肉の壁に挑む</h2>
+  <p class="goal">ゴール: ハードモード前の、最後のボスを倒す。</p>
+
+  <div class="warn"><b>注意</b>肉の壁を倒すと、世界は<strong>ハードモードになり、元には戻せません</strong>。それまでにやりたいこと（家づくり、装備の強化、宝箱あつめ）は、先に済ませてください。</div>
+
+  <h3>呼び出しかた</h3>
+  <ol>
+    <li><strong>ガイド</strong>が生きている状態にする（死んでいると呼び出せません）。</li>
+    <li><strong>ガイドのヴードゥー人形</strong>（Guide Voodoo Doll）を用意する。地獄にいる、あまり多くない敵「Voodoo Demon」が、必ず落とします。</li>
+    <li>地獄（世界のいちばん下）に行き、<strong>溶岩の中へ人形を投げ込む</strong>。人形が溶岩で壊れると、ガイドがその場で死に、肉の壁が現れます。</li>
+  </ol>
+  <p>ガイドは、近くにいなくても大丈夫です（生きてさえいれば）。地獄以外の溶岩では、ガイドが死ぬだけで、肉の壁は現れません。ガイドは、夜や、イベントの最中は復活できないので、気をつけてください。</p>
+
+  <h3>戦いの特徴</h3>
+  <ul>
+    <li>プレイヤーから、横に75マス以上離れた所に現れます。</li>
+    <li><strong>逃げられません</strong>（「Horrified」という状態になります）。世界の端にたどり着く前に、倒さなければなりません。</li>
+    <li>落としてくれる物: <strong>Pwnhammer</strong>（祭壇を壊せるハンマー）と、トレジャーバッグ。</li>
+  </ul>
+
+  <div class="tip"><b>ポイント</b>地獄は溶岩だらけです。戦う前に、広い平らな足場（橋）を作っておくと、動きやすくなります。体力・防御・回復薬を、しっかり用意してから挑みましょう。</div>
+
+  <figure class="shot">
+    <img src="images/s5-wof.png" alt="肉の壁" loading="lazy" onerror="this.parentNode.classList.add('missing')">
+    <div class="ph">ここにスクリーンショット: 地獄で肉の壁と戦っているところ</div>
+    <figcaption>地獄で、長い足場の上から戦う。画面の下に、ボスの体力バーが出る</figcaption>
+  </figure>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s5-2a">ハードモードになる前に、やりたいことを済ませた</label>
+    <label><input type="checkbox" data-k="s5-2b">肉の壁を倒した</label>
+  </div>
+</section>
+
+<section class="step" id="s5-3" data-title="5-3 世界の変化">
+  <h2><span class="num">5-3</span>ハードモードで、世界はどう変わる？</h2>
+  <p class="goal">ゴール: 世界の変化を、先に知っておく。</p>
+
+  <p>肉の壁を倒すと、画面にメッセージが出て、世界がハードモードになります。</p>
+  <ul>
+    <li><strong>聖なる地帯（Hallow）</strong>と、コラプションかクリムゾンが、世界を「V」の字に、上から下までのびる帯になって現れます。</li>
+    <li>この帯は、ハードモードのあいだ、<strong>はやく、積極的に広がります</strong>。家の近くまで来ると、住めなくなることがあります。</li>
+    <li>洞窟にも、聖なる地帯や、悪い地帯の地下版が出ます。</li>
+    <li>敵が、ずっと強くなります。</li>
+    <li>新しい鉱石が出てきます（次のステップ）。</li>
+  </ul>
+
+  <div class="tip"><b>ポイント</b>肉の壁が落とす Pwnhammer で、デモン／クリムゾンの祭壇（Altar）を壊すと、ハードモードの鉱石が生まれます。</div>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s5-3a">ハードモードでの世界の変化を、読んだ</label>
+  </div>
+</section>
+
+<section class="step" id="s5-4" data-title="5-4 新しい鉱石">
+  <h2><span class="num">5-4</span>ハードモードの鉱石</h2>
+  <p class="goal">ゴール: 掘る順番と、必要なつるはしがわかる。</p>
+
+  <table>
+    <tr><th>鉱石</th><th>掘るために必要な道具</th></tr>
+    <tr><td>コバルト Cobalt ／ パラジウム Palladium</td><td>モルテンのつるはし（Molten Pickaxe）</td></tr>
+    <tr><td>ミスリル Mythril ／ オリハルコン Orichalcum</td><td>コバルトかパラジウムのつるはし（かドリル）</td></tr>
+    <tr><td>アダマンタイト Adamantite ／ チタン Titanium</td><td>ミスリルかオリハルコンのつるはし（かドリル）</td></tr>
+    <tr><td>クロロファイト Chlorophyte</td><td>ドラックス（Drax）か、つるはし斧（Pickaxe Axe）</td></tr>
+  </table>
+
+  <p>ひとつ前の鉱石で作った道具で、次の鉱石を掘ります。地下ジャングルでは、ハードモードに入ると、クロロファイトが出はじめます。</p>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s5-4a">掘る順番（コバルト系 → ミスリル系 → アダマンタイト系）を覚えた</label>
+  </div>
+</section>
+
+<section class="step" id="s5-5" data-title="5-5 ハードモードのボス">
+  <h2><span class="num">5-5</span>ハードモードのボス</h2>
+  <p class="goal">ゴール: 次に倒すボスの順番がわかる。</p>
+
+  <table>
+    <tr><th>ボス</th><th>現れる条件</th></tr>
+    <tr><td>ツインズ<span class="en"> The Twins</span></td><td>夜に「Mechanical Eye」を使う。</td></tr>
+    <tr><td>デストロイヤー<span class="en"> The Destroyer</span></td><td>夜に「Mechanical Worm」を使う。</td></tr>
+    <tr><td>スケルトロン・プライム<span class="en"> Skeletron Prime</span></td><td>夜に「Mechanical Skull」を使う。</td></tr>
+    <tr><td>プランテラ<span class="en"> Plantera</span></td><td>機械のボス3体を全部倒すと、ジャングルが動き出す。地下ジャングルの「Plantera's Bulb」を壊すと現れる。</td></tr>
+    <tr><td>ゴーレム<span class="en"> Golem</span></td><td>プランテラが落とす鍵（Temple Key）を使って、ジャングルの神殿に入り、神殿の祭壇に「Lihzahrd Power Cell」を使う。</td></tr>
+    <tr><td>ムーンロード<span class="en"> Moon Lord</span></td><td>4本の「天の柱」をすべて壊すと現れる。</td></tr>
+  </table>
+
+  <p>ほかにも、釣りで呼び出す「Duke Fishron」、聖なる地帯の夜に「Prismatic Lacewing」を倒すと現れる「Empress of Light」、ゴーレムのあとにダンジョンの入口で戦う「Lunatic Cultist」などがいます。</p>
+  <p class="en">ボスの名前は英語のままです。ゲームの表示では、日本語名になっています。</p>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s5-5a">機械のボスの名前を3つ言える</label>
+  </div>
+</section>
+
+<section class="step" id="s5-6" data-title="5-6 長期目標">
+  <h2><span class="num">5-6</span>これからの目標は、自分で決める</h2>
+  <p class="goal">ゴール: 自分のペースで遊ぶ。</p>
+
+  <p>テラリアに、決まった「正解」はありません。ムーンロードを倒しても、まだ遊べます。次の中から、気になるものを選んでください。</p>
+  <ul>
+    <li><strong>ボスを順に倒す</strong>。最後のムーンロードまでを、目指す。</li>
+    <li><strong>建築を楽しむ</strong>。大きな家や、町を作る。NPC 全員を、住まわせる。</li>
+    <li><strong>集める</strong>。装備・アクセサリー・家具を、そろえる。</li>
+    <li><strong>探検する</strong>。まだ行っていない場所を、見に行く。</li>
+  </ul>
+
+  <p>わからないことがあれば、ゲーム内の「ガイド」に話しかけるか、<a href="https://terraria.wiki.gg/">Terraria Wiki</a> で調べてください。</p>
+
+  <div class="check">
+    <p>できたらチェック</p>
+    <label><input type="checkbox" data-k="s5-6a">自分の次の目標を、1つ決めた</label>
+  </div>
+</section>
+
+<div class="reset"><button type="button" id="reset">この回のチェックを全部はずす</button></div>
+
+<div class="pager">
+  <a href="session-4.html">← 第4回 戦闘とボス</a>
+  <a href="index.html">目次 →</a>
+</div>
+
+</main>
+
+<footer>
+  <p>非公式のファンページです。参考: <a href="https://terraria.wiki.gg/wiki/Wall_of_Flesh">Wall of Flesh</a> / <a href="https://terraria.wiki.gg/wiki/Hardmode">Hardmode</a> / <a href="https://terraria.wiki.gg/wiki/Bosses">Bosses</a></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
