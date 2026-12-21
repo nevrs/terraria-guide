@@ -14,10 +14,10 @@
 | s1-chop-tree.png | 木を切っている場面 | https://steamcommunity.com/sharedfiles/filedetails/?id=1095945153 |
 | s1-crafting.png | クラフトの画面 | https://scalacube.com/blog/terraria/how-to-craft-in-terraria |
 | s2-house.png | 大きな家の外観 | https://www.curseforge.com/terraria/maps/untouched-pre-hardmode-world-with-pylon-system-set |
-| s2-housing-menu.png | 住居メニューの家のマーク（「?」ボタンまでは写っていない） | https://allthings.how/terraria-how-to-assign-npc-rooms-and-move-villagers/ |
+| s2-housing-menu.png | ハウジングのメニューの家のマーク（「?」ボタンまでは写っていない） | https://allthings.how/terraria-how-to-assign-npc-rooms-and-move-villagers/ |
 | s3-cave.png | 洞窟の中 | https://steamcommunity.com/sharedfiles/filedetails/?l=japanese&id=241438204 |
 | s3-chest.png | 開いた金の宝箱（空） | 不明 |
-| s4-eoc.png | クトゥルフの目との戦闘 | https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=2583837895 |
+| s4-eoc.png | クトゥルフのめだまとの戦闘 | https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=2583837895 |
 | s5-wof.png | 肉の壁との戦闘 | https://steamcommunity.com/sharedfiles/filedetails/?l=spanish&id=2583837895 |
 
 取得の経緯: Terraria Wiki の画像は自動取得が 403 で弾かれたため、アクセス制限は迂回せずに、
