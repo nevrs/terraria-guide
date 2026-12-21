@@ -110,6 +110,11 @@ th { background: var(--code); }
 details { margin: .8rem 0; }
 summary { cursor: pointer; color: var(--accent); font-weight: bold; }
 
+/* よくある質問 */
+details.q { border-top: 1px solid var(--line); margin: 0; padding: .6rem 0; scroll-margin-top: 4.5rem; }
+details.q > summary { line-height: 1.6; padding: .1rem 0; }
+details.q[open] > summary { margin-bottom: .3rem; }
+
 /* 図・画像 */
 figure.shot, figure.diagram { margin: 1rem 0; }
 figure.shot img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); display: block; margin: 0 auto; image-rendering: pixelated; }
